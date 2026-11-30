@@ -1,0 +1,95 @@
+=== /etc ===
+/etc guarda archivos de configuracion del sistema en texto plano.
+total 1248
+-rw-r--r--  1 root   root    3444 jul  5  2023 adduser.conf
+-rw-r--r--  1 root   root      16 nov 21 23:40 adjtime
+drwxr-xr-x  3 root   root    4096 ene  8  2026 alsa
+drwxr-xr-x  2 root   root    4096 ene  8  2026 alternatives
+-rw-r--r--  1 root   root     335 abr  8  2024 anacrontab
+-rw-r--r--  1 root   root     433 abr  8  2024 apg.conf
+drwxr-xr-x  5 root   root    4096 ene  8  2026 apm
+drwxr-xr-x  3 root   root    4096 ene  8  2026 apparmor
+drwxr-xr-x  7 root   root    4096 nov 21 23:50 apparmor.d
+drwxr-xr-x  8 root   root    4096 nov 21 23:50 apt
+drwxr-xr-x  3 root   root    4096 ene  8  2026 avahi
+-rw-r--r--  1 root   root    2319 mar 31  2024 bash.bashrc
+-rw-r--r--  1 root   root      45 ene 24  2020 bash_completion
+drwxr-xr-x  2 root   root    4096 nov 22 02:16 bash_completion.d
+-rw-r--r--  1 root   root     367 ago  2  2022 bindresvport.blacklist
+drwxr-xr-x  2 root   root    4096 abr 19  2024 binfmt.d
+drwxr-xr-x  2 root   root    4096 ene  8  2026 bluetooth
+-rw-r-----  1 root   root      33 ene  8  2026 brlapi.key
+drwxr-xr-x  7 root   root    4096 ene  8  2026 brltty
+--------------------------------------------------
+
+=== /var ===
+/var guarda datos que cambian: registros, colas y caches.
+total 36K
+drwxr-xr-x  2 root root   4,0K nov 26 10:20 backups
+drwxr-xr-x 23 root root   4,0K nov 22 02:08 cache
+drwxr-xr-x 72 root root   4,0K nov 22 02:16 lib
+drwxrwsr-x  2 root staff  4,0K abr 22  2024 local
+lrwxrwxrwx  1 root root      9 nov 21 23:38 lock -> /run/lock
+drwxrwxr-x 13 root syslog 4,0K nov 29 21:22 log
+drwxrwsr-x  2 root mail   4,0K ene  8  2026 mail
+drwxr-xr-x  2 root root   4,0K ene  8  2026 opt
+lrwxrwxrwx  1 root root      4 nov 21 23:38 run -> /run
+drwxr-xr-x  7 root root   4,0K ene  8  2026 spool
+drwxrwxrwt 12 root root   4,0K nov 29 23:19 tmp
+--------------------------------------------------
+
+=== /home ===
+/home contiene un subdirectorio por usuario con sus archivos personales.
+total 4
+drwxr-x--- 16 cmullisaca cmullisaca 4096 nov 29 23:35 cmullisaca
+--------------------------------------------------
+
+=== /bin ===
+/bin contiene programas esenciales disponibles para todo usuario.
+lrwxrwxrwx 1 root root 7 nov 21 23:30 /bin -> usr/bin
+--------------------------------------------------
+
+=== /tmp ===
+/tmp contiene archivos temporales que se vacian al reiniciar.
+total 52K
+-rw------- 1 cmullisaca cmullisaca    0 nov 29 21:54 config-err-y6MKAh
+drwxrwxrwx 2 cmullisaca cmullisaca 4,0K nov 29 21:55 mintUpdate
+drwx------ 3 root       root       4,0K nov 29 21:54 systemd-private-493c6fa8ed504481ba2e21ebcbdda509-colord.service-RnXD9j
+drwx------ 3 root       root       4,0K nov 29 22:07 systemd-private-493c6fa8ed504481ba2e21ebcbdda509-fwupd.service-IWDGEk
+drwx------ 3 root       root       4,0K nov 29 21:21 systemd-private-493c6fa8ed504481ba2e21ebcbdda509-ModemManager.service-xgTOKZ
+drwx------ 3 root       root       4,0K nov 29 21:21 systemd-private-493c6fa8ed504481ba2e21ebcbdda509-polkit.service-XIbb11
+drwx------ 3 root       root       4,0K nov 29 21:21 systemd-private-493c6fa8ed504481ba2e21ebcbdda509-power-profiles-daemon.service-Nmwjau
+drwx------ 3 root       root       4,0K nov 29 21:21 systemd-private-493c6fa8ed504481ba2e21ebcbdda509-switcheroo-control.service-Xb4IIh
+drwx------ 3 root       root       4,0K nov 29 21:21 systemd-private-493c6fa8ed504481ba2e21ebcbdda509-systemd-logind.service-ebvVdO
+drwx------ 3 root       root       4,0K nov 29 21:21 systemd-private-493c6fa8ed504481ba2e21ebcbdda509-systemd-resolved.service-pY74jE
+drwx------ 3 root       root       4,0K nov 29 21:21 systemd-private-493c6fa8ed504481ba2e21ebcbdda509-systemd-timesyncd.service-AUkY3O
+drwx------ 3 root       root       4,0K nov 29 21:24 systemd-private-493c6fa8ed504481ba2e21ebcbdda509-upower.service-7FIFGC
+drwxrwxrwt 2 root       root       4,0K nov 29 21:21 VMwareDnD
+drwx------ 2 root       root       4,0K nov 29 21:21 vmware-root_832-2730693535
+--------------------------------------------------
+
+=== /proc ===
+/proc es un sistema virtual: el kernel genera su contenido al leerlo.
+total 0
+dr-xr-xr-x  9 root             root                           0 nov 29 21:18 1
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 10
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 100
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 101
+dr-xr-xr-x  9 root             root                           0 nov 29 21:21 1012
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 102
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 103
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 104
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 105
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 106
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 107
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 108
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 109
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 113
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 114
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 116
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 12
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 124
+dr-xr-xr-x  9 root             root                           0 nov 29 21:20 126
+--------------------------------------------------
+
+Exploracion completada.
