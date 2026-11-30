@@ -1,0 +1,17 @@
+#!/bin/bash
+# respaldar-trabajo.sh - Respalda los archivos modificados en los ultimos N dias
+# Autor: Cecilia Mullisaca
+# Fecha: 2026-11-30
+# Uso: ./respaldar-trabajo.sh [dias] (por omision, 7 dias)
+# Descripcion: empaqueta en respaldos/ los archivos recientes de esta carpeta,
+# excluyendo temporales y los respaldos anteriores.
+
+set -euo pipefail
+
+# Directorio real del script (resuelve enlaces simbolicos, para ~/bin)
+SCRIPT_DIR="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
+DIAS="${1:-7}"
+DEST="$SCRIPT_DIR/respaldos"
+mkdir -p "$DEST"
+NOMBRE="respaldo-$(date +%F).tar.gz"
+RUTA="$DEST/$NOMBRE"
