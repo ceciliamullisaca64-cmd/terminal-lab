@@ -19,7 +19,6 @@ uso() {
 if [[ "${1:-}" == "-h" ]]; then
   uso
 fi
-
 OPCION="${1:-}"
 
 case "$OPCION" in
@@ -29,6 +28,12 @@ case "$OPCION" in
     head -n 5 /etc/os-release
     uptime -p
     free -h | head -n 2
+    ;;
+  -u)
+    echo "=== Usuario ==="
+    whoami
+    id
+    groups
     ;;
 esac
 
